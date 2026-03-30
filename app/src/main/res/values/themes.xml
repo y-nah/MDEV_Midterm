@@ -1,9 +1,8 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.Midterms" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Theme.MidtermMDEV" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorSurface">#F5F0F5</item>
+        <item name="colorSurfaceVariant">#DEDEDE</item>
+        <item name="colorOnSurface">#111111</item>
+        <item name="colorOnSurfaceVariant">#555555</item>
     </style>
-
-    <style name="Theme.Midterms" parent="Base.Theme.Midterms" />
 </resources>
